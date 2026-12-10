@@ -1,0 +1,6 @@
+{
+  "name": "Rest, Motion, Reference Frames, Distance-Displacement & Speed-Velocity Studio",
+  "description": "Interactive 60 FPS physics visualization studio exploring reference frames, 5 types of motion, distance vs displacement vectors, and uniform speed vs non-uniform velocity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
